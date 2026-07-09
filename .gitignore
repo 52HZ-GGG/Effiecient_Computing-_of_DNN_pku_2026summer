@@ -1,0 +1,25 @@
+# Reference materials (third-party code, not to be submitted)
+Reference_Material/
+
+# Build artifacts
+*.o
+*.exe
+*.out
+a.out
+*.so
+*.dylib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# C++ compilation
+q2_im2col
+q3_matmul
+matmul_quick_test
