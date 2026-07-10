@@ -19,6 +19,11 @@ a.out
 .DS_Store
 Thumbs.db
 
+# Lab submissions (personal work, not to be committed)
+**/Lab1_Submission/
+**/Lab2_Submission/
+**/hw-1_submission/
+
 # C++ compilation
 q2_im2col
 q3_matmul
